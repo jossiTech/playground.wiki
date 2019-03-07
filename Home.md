@@ -18,7 +18,7 @@ Here (LINK) you can find the sketch that work fine for the board, feel free to u
 I descirbed HERE a straightforward way to visualize the 4 Temperatures on Cayenne: LINK
 
 
-# Required hardware
+## Required-hardware
 
 a)	Build on a Breadboard
 -	Breadboard
