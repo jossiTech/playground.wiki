@@ -1,6 +1,6 @@
 # Introduction
 
-(BILD mit Gehäuse offen und Gehäuse geschlossen)
+![JT-P2](./images/JT-P2-JPG)
 
 I have built a TTN-Node bringing 4x 1-Wire-Channels to screw-terminals. I personally connect 4x 18B20 Temperature-sensors to visualize the diffrent temperatures of my heating system, i messure the inlet temperature, the return temperature, the temperatur oft the hot water tank and the outside temperature.
 
